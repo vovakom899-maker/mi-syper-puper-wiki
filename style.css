@@ -1,0 +1,116 @@
+body{
+    font-size: 10px;
+    color:lightslategray;
+    font-family: Verdana;
+    background-image: url("img/фон.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.btn{
+    color:rgb(0, 0, 0);
+    background-color: rgb(350, 14, 14);
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.header{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #222;
+    color: white;
+    padding: 15px;
+}
+
+html, body{
+    height: 100%;
+    margin: 0;
+}
+
+.container{
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 20px;
+    margin: 40px auto;
+    max-width: 90%;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+iframe {
+    display: block;
+    margin: 30px auto;
+    border-radius: 20px;
+}
+
+h1{
+    text-align: center;
+    font-size: 48px;
+    color: #ff3737;
+    margin-bottom: 100px;
+}    
+
+R {line-height: 1.7;
+    text-align: justify;
+    color: burlywood;
+    font-size: 11px;
+
+}
+
+.button {
+     margin: 5px 10px;
+     padding: 8px 10px;
+     background-color: aquamarine;
+     color: black;
+     text-decoration: none;
+     border-radius: 10px;
+     display: inline-block;
+     transition: 0.3;
+}
+
+.button:hover{
+    background-color: blue;
+}
+
+table {
+    margin: 20px auto;
+    background-color: azure;
+    border-radius: 10px;
+    background-color: #222;
+    border-collapse: collapse;
+}
+
+td{
+    padding: 10px 15px;
+    border-bottom: 1px solid slategray;
+}
+
+.main_img:hover {
+    width: 150px;
+}
+
+.main_img {
+    transition: width 0.3 ease-out 0s,;
+}
